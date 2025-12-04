@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: notes-api
+    env: docker
+    dockerfilePath: Dockerfile
+    plan: free
